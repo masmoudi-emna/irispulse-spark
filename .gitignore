@@ -1,0 +1,10 @@
+data/
+lakehouse/
+models/
+checkpoints/
+jars/*.jar
+.env
+.env.*
+!.env.example
+**/.ipynb_checkpoints/
+__pycache__/
